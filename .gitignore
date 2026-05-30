@@ -1,0 +1,45 @@
+# Local private thesis content
+main.tex
+abstract-zh.tex
+abstract-en.tex
+acknowledgements.tex
+references.bib
+chapters/
+figures/
+tables/
+appendices/
+data/
+notes/
+drafts/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Generated PDF files, except template assets and documentation
+*.pdf
+!xdulogo.pdf
+!xduts.pdf
+
+# Local editor and OS files
+.vscode/
+.idea/
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Local upstream source checkout kept for reference
+xduts-source/
